@@ -1,0 +1,46 @@
+$background: #edf2f7;
+$panel: #ffffff;
+$primary: #1f78ff;
+$text: #3a3a3a;
+$shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+$radius: 24px;
+
+@mixin center-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eef5ff 0%, #f8fbff 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: $text;
+  @include center-screen;
+}
+
+.page {
+  width: min(92vw, 960px);
+  padding: 2rem;
+}
+
+.card {
+  background: $panel;
+  border-radius: $radius;
+  padding: 2.4rem 2.6rem;
+  box-shadow: $shadow;
+  border: 1px solid rgba(31, 120, 255, 0.08);
+
+  h1 {
+    margin: 0 0 1rem;
+    color: $primary;
+    font-size: clamp(2rem, 2.5vw, 2.8rem);
+  }
+
+  p {
+    margin: 0 0 0.85rem;
+    line-height: 1.75;
+    color: lighten($text, 12%);
+  }
+}

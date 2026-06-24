@@ -1,0 +1,1 @@
+Compile styles.scss into CSS using Sass.
